@@ -1,0 +1,52 @@
+<!--meta title="お問い合わせ｜株式会社翠" desc="酒類の卸売に関するご相談、ECサイトでのお買い物に関するご質問、ECサイト構築支援のお見積り依頼、採用へのご応募はこちらから。" nav="contact" -->
+<section class="page-hero">
+  <div class="stage"><img class="still" src="{{R}}img/ci-06-stationery.jpg" alt="" style="object-position:50% 50%"></div>
+  <div class="title"><div class="wrap"><span class="en">Contact</span><h1>お問い合わせ</h1></div></div>
+</section>
+<nav class="crumbs" aria-label="現在地"><div class="wrap"><ol><li><a href="{{R}}index.html">トップ</a></li><li aria-current="page">お問い合わせ</li></ol></div></nav>
+
+<section class="sec">
+  <div class="wrap">
+    <div class="lead center rv" style="max-width:820px;margin:0 auto">
+      <p>当社サービスへご興味をお持ちいただき、誠にありがとうございます。</p>
+      <p>酒類の卸売に関するご相談、ECサイトでのお買い物に関するご質問、ECサイト構築支援のお見積り依頼、採用へのご応募など、下記フォームよりお気軽にお問い合わせください。担当者より折り返しご連絡いたします。</p>
+      <p class="muted" style="font-size:14px">なお、酒類に関するお取引・ご相談の内容によっては、確認のためお時間をいただく場合がございます。あらかじめご了承ください。</p>
+    </div>
+
+    <form class="form" novalidate>
+      <div class="field"><span class="fl" id="l-kind">お問い合わせ種類<span class="req">必須</span></span>
+        <div class="choices" role="radiogroup" aria-labelledby="l-kind">
+          <label><input type="radio" name="kind" value="相談" required checked> ご依頼・ご相談</label>
+          <label><input type="radio" name="kind" value="求人応募"> 求人応募</label></div></div>
+      <div class="field"><label for="f-name">お名前<span class="req">必須</span></label><input id="f-name" type="text" name="name" autocomplete="name" required></div>
+      <div class="field"><label for="f-company">会社名<span class="opt">任意</span></label><input id="f-company" type="text" name="company" autocomplete="organization"></div>
+      <div class="field"><label for="f-dept">部署・役職<span class="opt">任意</span></label><input id="f-dept" type="text" name="dept" autocomplete="organization-title"></div>
+      <div class="field"><label for="f-tel">電話番号<span class="req">必須</span></label><input id="f-tel" type="tel" name="tel" autocomplete="tel" required></div>
+      <div class="field"><label for="f-mail">メールアドレス<span class="req">必須</span></label><input id="f-mail" type="email" name="email" autocomplete="email" required></div>
+      <div class="field"><span class="fl" id="l-topic">お問い合わせ種別<span class="req">必須</span><br><small class="muted">複数選択可</small></span>
+        <div class="choices topic-box" role="group" aria-labelledby="l-topic">
+          <label><input type="checkbox" name="topic" value="酒類卸売"> 酒類卸売について</label>
+          <label><input type="checkbox" name="topic" value="ECでのお買い物"> ECサイトでのお買い物について</label>
+          <label><input type="checkbox" name="topic" value="EC構築支援"> ECサイト構築支援について</label>
+          <label><input type="checkbox" name="topic" value="取材・提携"> 取材・提携について</label>
+          <label><input type="checkbox" name="topic" value="その他"> その他</label></div></div>
+      <div class="field"><label for="f-body">お問い合わせ内容詳細<span class="opt">任意</span></label><textarea id="f-body" name="body"></textarea></div>
+      <p class="agree">ご入力いただいた個人情報は、<a href="{{R}}privacy/index.html">プライバシーポリシー</a>に基づき適切に取り扱います。</p>
+      <button class="btn submit" type="submit">内容を確認して送信</button>
+      <div class="form-msg" tabindex="-1" role="status"><b>このフォームはデザイン確認用です。</b><br>送信先はまだ設定していません（WordPress へ移すときにメール送信をつなぎます）。</div>
+    </form>
+
+    <div class="notes rv">
+      <ul>
+        <li>フォームでの送信ができない場合は、おそれいりますが、お電話（03-6821-1109／受付時間 9:00-18:00）にてご連絡ください。</li>
+        <li>お問い合わせへの回答は、営業日ベースで順次対応いたします。</li>
+        <li>当社は20歳未満の方への酒類販売は行っておりません。商品購入に関するお問い合わせの際、年齢確認をさせていただく場合があります。</li>
+        <li>ご入力いただいた個人情報は、プライバシーポリシーに基づき適切に取り扱います。</li>
+      </ul>
+    </div>
+  </div>
+</section>
+<script>
+  /* 採用情報から来たときは「求人応募」を選んでおく */
+  if (location.hash === '#recruit' || /[?&]type=recruit/.test(location.search)) { const r = document.querySelector('input[name="kind"][value="求人応募"]'); if (r) r.checked = true; }
+</script>
